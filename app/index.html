@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Get Bokly</title>
+<script src="../config.js"></script>
+<script>
+  // Target of the QR code on bokly.app. Sends visitors to the App Store once
+  // BOKLY_APP_STORE_ID is set in config.js, otherwise to the homepage.
+  location.replace(/^[0-9]+$/.test(BOKLY_APP_STORE_ID)
+    ? 'https://apps.apple.com/se/app/id' + BOKLY_APP_STORE_ID
+    : '/');
+</script>
+</head>
+<body><p><a href="/">Continue to Bokly</a></p></body>
+</html>

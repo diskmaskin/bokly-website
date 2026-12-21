@@ -104,3 +104,8 @@ details p{color:var(--ink-2);padding:0 0 22px}
   .foot{margin-top:180px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* QR code: only on larger screens, where visitors aren't on their phone */
+.qr{display:none;margin:28px auto 0;font-size:14px;color:var(--muted)}
+.qr img{width:104px;height:104px;margin:0 auto 10px}
+@media (min-width:700px){.qr:not([hidden]){display:block}}
