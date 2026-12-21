@@ -9,7 +9,9 @@
 <link rel="alternate" hreflang="en" href="https://bokly.app/">
 <link rel="alternate" hreflang="sv" href="https://bokly.app/sv.html">
 <link rel="alternate" hreflang="x-default" href="https://bokly.app/">
-<meta name="theme-color" content="#fcf9f1">
+<meta name="theme-color" content="#fcf9f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1714" media="(prefers-color-scheme: dark)">
+<script src="theme.js"></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Bokly">
 <meta property="og:url" content="https://bokly.app/sv.html">
@@ -30,7 +32,7 @@
 <body>
 <header class="wrap nav">
   <a class="brand" href="sv.html" aria-label="Bokly startsida">bokly</a>
-  <a class="lang" href="./" hreflang="en" lang="en">English</a>
+  <div class="nav-end"><a class="lang" href="./" hreflang="en" lang="en">English</a><button class="theme" type="button" aria-label="Switch to dark mode"><svg class="i moon" aria-hidden="true"><use href="icons.svg#moon"/></svg><svg class="i sun" aria-hidden="true"><use href="icons.svg#sun"/></svg></button></div>
 </header>
 
 <main>

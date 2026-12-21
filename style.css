@@ -1,13 +1,29 @@
 /* Bokly, mobile first */
 :root{
-  --ink:#103e30;--ink-2:#4a5f55;--muted:#6b7b72;--accent:#2f6b51;
-  --paper:#fcf9f1;--sage:#eaefe3;--rule:#103e301f;
+  color-scheme:light;
+  --bg:#fcf9f1;--text:#103e30;--text-2:#4a5f55;--muted:#6b7b72;--accent:#2f6b51;
+  --surface:#eaefe3;--rule:#103e301f;
+  --btn:#103e30;--btn-text:#fff;--btn-hover:#215a45;
   --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Segoe UI","Helvetica Neue",Arial,sans-serif;
   --gutter:22px;
 }
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){
+    color-scheme:dark;
+    --bg:#0e1714;--text:#eef1ea;--text-2:#b7c4bc;--muted:#8d9e95;--accent:#8fc7a6;
+    --surface:#18241f;--rule:#eef1ea1f;
+    --btn:#eef1ea;--btn-text:#0e1714;--btn-hover:#d3e0d6;
+  }
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#0e1714;--text:#eef1ea;--text-2:#b7c4bc;--muted:#8d9e95;--accent:#8fc7a6;
+  --surface:#18241f;--rule:#eef1ea1f;
+  --btn:#eef1ea;--btn-text:#0e1714;--btn-hover:#d3e0d6;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.5 var(--sans);-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
 img{max-width:100%;display:block}
 a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
 p,ul,ol{margin:0}
@@ -24,73 +40,87 @@ h3{font-size:21px;letter-spacing:-.02em}
 /* Nav */
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{font:700 28px/1 var(--sans);letter-spacing:-.06em;text-decoration:none;-webkit-text-stroke:1px currentColor}
-.lang{font-size:15px;font-weight:500;text-decoration:none;color:var(--ink-2)}
-.lang:hover{color:var(--ink)}
+.nav-end{display:flex;align-items:center;gap:6px}
+.lang{font-size:15px;font-weight:500;text-decoration:none;color:var(--text-2);padding:8px 10px}
+.lang:hover{color:var(--text)}
+.theme{display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:transparent;color:var(--text-2);cursor:pointer;padding:0}
+.theme:hover{background:var(--surface);color:var(--text)}
+.theme .sun{display:none}
+:root[data-theme=dark] .theme .sun{display:block}
+:root[data-theme=dark] .theme .moon{display:none}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .theme .sun{display:block}
+  :root:not([data-theme=light]) .theme .moon{display:none}
+}
 
 /* Button */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:0 30px 0 24px;border-radius:999px;background:var(--ink);color:#fff;font-size:17px;font-weight:600;text-decoration:none;transition:background .2s}
-.btn:hover{background:#215a45}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:0 30px 0 24px;border-radius:999px;background:var(--btn);color:var(--btn-text);font-size:17px;font-weight:600;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--btn-hover)}
 .btn .i{stroke-width:1.8}
 .btn[aria-disabled=true]{cursor:default}
 
 /* Hero */
 .hero{text-align:center;padding:48px 0 0}
-.lead{font-size:clamp(20px,4.8vw,26px);color:var(--ink-2);margin:18px auto 32px;letter-spacing:-.02em}
+.lead{font-size:clamp(20px,4.8vw,26px);color:var(--text-2);margin:18px auto 32px;letter-spacing:-.02em}
 .photo{width:min(100%,1200px);height:auto;aspect-ratio:4/3;object-fit:cover;margin:56px auto 0}
+
+/* QR code: only on larger screens, where visitors aren't on their phone.
+   Always dark on light so every camera can read it. */
+.qr{display:none;margin:28px auto 0;font-size:14px;color:var(--muted)}
+.qr img{width:120px;height:120px;margin:0 auto 10px;padding:8px;border-radius:14px;background:#fcf9f1}
+@media (min-width:700px){.qr:not([hidden]){display:block}}
 
 /* Blocks */
 .block{padding:96px 0 0}
 .prices{display:grid;gap:40px;text-align:center}
 .amount{font-size:clamp(64px,16vw,104px);font-weight:700;letter-spacing:-.05em;line-height:1}
-.prices p:last-child{color:var(--ink-2);margin-top:10px;font-size:19px}
+.prices p:last-child{color:var(--text-2);margin-top:10px;font-size:19px}
 .note{text-align:center;color:var(--muted);font-size:15px;margin-top:48px}
 .steps{display:grid;gap:40px;text-align:center}
 .steps .i{width:34px;height:34px;color:var(--accent);margin:0 auto 14px;stroke-width:1.4}
-.steps p{color:var(--ink-2);margin:6px auto 0;max-width:28ch}
+.steps p{color:var(--text-2);margin:6px auto 0;max-width:28ch}
 
 /* FAQ */
 .faq>div{max-width:720px;margin:0 auto}
-.faq details{border-bottom:1px solid var(--rule)}
-.faq details:first-child{border-top:1px solid var(--rule)}
+.faq details,.doc details{border-bottom:1px solid var(--rule)}
+.faq details:first-child,.doc details:first-of-type{border-top:1px solid var(--rule)}
 summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;font-size:18px;font-weight:600}
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";font-size:24px;font-weight:300;line-height:1;flex:none;color:var(--muted);transition:transform .2s}
 details[open] summary:after{transform:rotate(45deg)}
-details p{color:var(--ink-2);padding:0 0 22px}
+details>p,details>ol{color:var(--text-2);padding:0 0 22px}
+details>ol{list-style:decimal;padding-left:22px;display:grid;gap:4px}
 
 /* Footer */
-.foot{margin-top:120px;padding:40px 0 32px;border-top:1px solid var(--rule);font-size:14px;color:var(--ink-2);display:grid;gap:22px}
-.ask{font-size:17px;color:var(--ink)}
+.foot{margin-top:120px;padding:40px 0 32px;border-top:1px solid var(--rule);font-size:14px;color:var(--text-2);display:grid;gap:22px}
+.ask{font-size:17px;color:var(--text)}
 .ask a{font-weight:600}
 .foot-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 .foot nav{display:flex;gap:24px}
 .foot nav a{text-decoration:none}
 .foot nav a:hover{text-decoration:underline}
 .social{display:flex;gap:6px}
-.social a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--ink-2)}
-.social a:hover{background:var(--sage);color:var(--ink)}
+.social a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--text-2)}
+.social a:hover{background:var(--surface);color:var(--text)}
 .copy{color:var(--muted);font-size:13px}
 
-/* Legal pages */
+/* Legal and support pages */
 .doc{padding:32px 0 0;max-width:720px}
 .doc h1{font-size:clamp(38px,9vw,56px);margin:0 0 10px}
 .doc .updated{color:var(--muted);margin-bottom:28px}
-.doc .intro{font-size:19px;color:var(--ink-2);margin-bottom:40px}
+.doc .intro{font-size:19px;color:var(--text-2);margin-bottom:40px}
+.doc .intro a{font-weight:600;color:var(--text)}
+.doc h2.sub{font-size:24px;text-align:left;margin:48px 0 12px}
 .doc+.foot{margin-top:72px}
 .row{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--rule)}
-.row-i{width:44px;height:44px;border-radius:12px;background:var(--sage);display:grid;place-items:center;color:var(--accent)}
+.row-i{width:44px;height:44px;border-radius:12px;background:var(--surface);display:grid;place-items:center;color:var(--accent)}
 .row h2{font-size:18px;letter-spacing:-.01em;text-align:left;margin:10px 0 6px}
-.row p,.row li{color:var(--ink-2)}
+.row p,.row li{color:var(--text-2)}
 .row ul{display:grid;gap:4px;margin-top:4px}
 .row li{padding-left:16px;position:relative}
 .row li:before{content:"";position:absolute;left:2px;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
 .row p+p,.row p+ul,.row ul+p{margin-top:8px}
-.row a{font-weight:600}
-.row .pill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.row .pill-list li{padding:4px 12px;border-radius:999px;background:var(--sage);font-size:15px}
-.row .pill-list li:before{display:none}
-.link{font-weight:500;text-decoration:none;color:var(--ink-2)}
-.link:hover{color:var(--ink)}
+.row a{font-weight:600;color:var(--text)}
 
 @media (min-width:700px){
   :root{--gutter:40px}
@@ -104,8 +134,3 @@ details p{color:var(--ink-2);padding:0 0 22px}
   .foot{margin-top:180px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-
-/* QR code: only on larger screens, where visitors aren't on their phone */
-.qr{display:none;margin:28px auto 0;font-size:14px;color:var(--muted)}
-.qr img{width:104px;height:104px;margin:0 auto 10px}
-@media (min-width:700px){.qr:not([hidden]){display:block}}
