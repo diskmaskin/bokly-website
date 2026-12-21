@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>You're invited to Bokly</title>
+    <meta name="description" content="A friend invited you to Bokly: borrow books from people nearby and lend out your own.">
+    <meta property="og:title" content="You're invited to Bokly">
+    <meta property="og:description" content="Borrow books from people nearby and lend out your own.">
+    <meta property="og:image" content="https://bokly.app/bokly-icon.png">
+    <style>
+        :root { color-scheme: light dark; --accent: #c2410c; }
+        body { font-family: -apple-system, system-ui, sans-serif; margin: 0; min-height: 100vh; display: flex;
+               align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; }
+        main { max-width: 420px; }
+        img { width: 72px; height: 72px; border-radius: 16px; }
+        h1 { font-size: 1.6rem; margin: 16px 0 8px; }
+        p { color: #6b7280; line-height: 1.5; }
+        .code { font: 600 1.8rem ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: 0.12em;
+                padding: 14px 18px; border: 2px dashed var(--accent); border-radius: 12px; margin: 20px 0 12px; }
+        button, a.button { display: block; width: 100%; box-sizing: border-box; padding: 14px; margin: 10px 0;
+                border-radius: 12px; font: 600 1rem -apple-system, system-ui, sans-serif; cursor: pointer;
+                text-decoration: none; border: 2px solid var(--accent); }
+        a.button.primary { background: var(--accent); color: #fff; }
+        button { background: transparent; color: var(--accent); }
+        ol { text-align: left; color: #6b7280; line-height: 1.6; padding-left: 1.2em; }
+        .small { font-size: 0.85rem; }
+        .small a { color: var(--accent); }
+        [hidden] { display: none !important; }
+    </style>
+</head>
+<body>
+    <main>
+        <img src="/bokly-icon.png" alt="Bokly">
+        <h1>You're invited to Bokly</h1>
+        <p>Borrow books from people nearby and lend out your own.</p>
+
+        <div id="with-code" hidden>
+            <div class="code" id="code"></div>
+            <button id="copy" type="button">Copy code</button>
+            <a class="button" id="open-app" href="#">I have Bokly: open it</a>
+        </div>
+
+        <a class="button primary" id="get"
+           href="mailto:support@bokly.app?subject=Bokly%20beta%20access%20request&amp;body=Hi%20Bokly%2C%0A%0AI%20was%20invited%20and%20would%20like%20access%20to%20the%20Bokly%20beta.%0A%0AThe%20email%20address%20linked%20to%20my%20Apple%20Account%20is%3A%0A%5Benter%20email%5D%0A%0AThank%20you.">Get Bokly (beta access)</a>
+
+        <ol id="steps" hidden>
+            <li>Get Bokly. During the beta we send a TestFlight invitation, normally within 24 hours.</li>
+            <li>Sign in and enter the code above when Bokly asks (or in Profile &rarr; Enter Invite Code).</li>
+            <li>Borrow or lend your first book. Your friend earns a reward; it costs you nothing.</li>
+        </ol>
+
+        <p class="small">Invite codes work for new accounts, within 30 days of signing up and before the first borrow.
+            <a href="/terms.html#invites">Invite program terms</a></p>
+    </main>
+    <script>
+        // ?code=K7QX2MPA (same rules as the app: 8 characters, no 0/O/1/I)
+        var raw = new URLSearchParams(location.search).get("code") || "";
+        var code = raw.toUpperCase().replace(/[^A-Z0-9]/g, "");
+        if (/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{8}$/.test(code)) {
+            document.getElementById("code").textContent = code;
+            document.getElementById("with-code").hidden = false;
+            document.getElementById("steps").hidden = false;
+            // With the app installed, iOS opens this page's link in the app directly (universal link);
+            // this button covers the cases where it doesn't (e.g. the link was opened inside another app).
+            document.getElementById("open-app").href = "bokly://invite?code=" + code;
+            var copy = document.getElementById("copy");
+            copy.addEventListener("click", function () {
+                navigator.clipboard.writeText(code).then(function () {
+                    copy.textContent = "Copied";
+                    setTimeout(function () { copy.textContent = "Copy code"; }, 2000);
+                });
+            });
+        }
+    </script>
+</body>
+</html>
