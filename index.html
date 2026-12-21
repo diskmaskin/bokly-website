@@ -27,109 +27,61 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Bokly","url":"https://bokly.app/","logo":"https://bokly.app/bokly-icon.png","email":"support@bokly.app","areaServed":"SE","sameAs":["https://www.instagram.com/bokly.app/","https://www.facebook.com/share/19zVZhKRdz/"]}</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 <header class="wrap nav">
   <a class="brand" href="./" aria-label="Bokly home">bokly</a>
-  <nav aria-label="Main"><a href="#pricing">Pricing</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
-  <div class="nav-end">
-    <a class="lang" href="sv.html" hreflang="sv" lang="sv">Svenska</a>
-    <a class="btn btn-sm" href="#install" data-store><svg class="i" aria-hidden="true"><use href="icons.svg#download"/></svg>Install App</a>
-  </div>
+  <a class="lang" href="sv.html" hreflang="sv" lang="sv">Svenska</a>
 </header>
 
-<main id="main">
-<section class="wrap hero" aria-labelledby="hero-title">
-  <div class="intro">
-    <p class="kicker">Book lending between neighbours</p>
-    <h1 id="hero-title">Borrow books<br><em>from neighbours.</em></h1>
-    <p class="lead">59&nbsp;kr for 26&nbsp;days with a book from someone nearby. Lend yours and earn 30&nbsp;kr every time one comes back.</p>
-    <div class="actions">
-      <a class="btn" href="#install" data-store><svg class="i" aria-hidden="true"><use href="icons.svg#download"/></svg>Install App</a>
-      <a class="link" href="#how">How it works</a>
-    </div>
-    <ul class="meta">
-      <li><svg class="i" aria-hidden="true"><use href="icons.svg#phone"/></svg>For iPhone in Sweden</li>
-      <li><svg class="i" aria-hidden="true"><use href="icons.svg#lock"/></svg>Secure payments with Stripe</li>
-    </ul>
-  </div>
-  <img class="photo" src="handoff.jpg" srcset="handoff-960.jpg 960w, handoff.jpg 1536w" sizes="(max-width: 899px) 92vw, 52vw" width="1536" height="1024" fetchpriority="high" alt="Two people handing over a stack of books on a sunny street">
-</section>
-
-<section class="band" id="pricing" aria-labelledby="pricing-title">
+<main>
+<section class="hero">
   <div class="wrap">
-    <h2 class="sr-only" id="pricing-title">Pricing</h2>
-    <div class="prices">
-      <article class="price">
-        <h3><svg class="i" aria-hidden="true"><use href="icons.svg#book"/></svg>Borrow</h3>
-        <p class="amount">59&nbsp;kr</p>
-        <p class="per">per book</p>
-        <ul class="facts">
-          <li><svg class="i" aria-hidden="true"><use href="icons.svg#calendar"/></svg>26 days to read</li>
-          <li><svg class="i" aria-hidden="true"><use href="icons.svg#card"/></svg>Charged only when the lender approves</li>
-        </ul>
-      </article>
-      <article class="price">
-        <h3><svg class="i" aria-hidden="true"><use href="icons.svg#coins"/></svg>Lend</h3>
-        <p class="amount">30&nbsp;kr</p>
-        <p class="per">per completed loan</p>
-        <ul class="facts">
-          <li><svg class="i" aria-hidden="true"><use href="icons.svg#check"/></svg>You approve every request</li>
-          <li><svg class="i" aria-hidden="true"><use href="icons.svg#refresh"/></svg>Free payouts from 100&nbsp;kr</li>
-        </ul>
-      </article>
-    </div>
+    <h1>Borrow books<br>from neighbours.</h1>
+    <p class="lead">The bookshelves around you, in one app.</p>
+    <a class="btn" data-store><svg class="i" aria-hidden="true"><use href="icons.svg#download"/></svg>Install App</a>
   </div>
+  <img class="photo" src="handoff.jpg" srcset="handoff-960.jpg 960w, handoff.jpg 1536w" sizes="(max-width: 1240px) 100vw, 1200px" width="1536" height="1024" fetchpriority="high" alt="Two people handing over a stack of books on a sunny street">
 </section>
 
-<section class="wrap section" id="how" aria-labelledby="how-title">
-  <h2 id="how-title">How it works</h2>
+<section class="wrap block" aria-labelledby="pricing-title">
+  <h2 id="pricing-title">Simple pricing.</h2>
+  <div class="prices">
+    <div><p class="amount">59 kr</p><p>to borrow a book for 26 days</p></div>
+    <div><p class="amount">30 kr</p><p>for you, each time your book comes back</p></div>
+  </div>
+  <p class="note">Paid securely through Stripe. Charged only when the lender approves.</p>
+</section>
+
+<section class="wrap block" aria-labelledby="how-title">
+  <h2 id="how-title">How it works.</h2>
   <ol class="steps">
-    <li><svg class="i step-i" aria-hidden="true"><use href="icons.svg#search"/></svg><h3>Find a book</h3><p>Search by title or ISBN and see who has a copy nearby.</p></li>
-    <li><svg class="i step-i" aria-hidden="true"><use href="icons.svg#pin"/></svg><h3>Meet up</h3><p>Send a request. Once approved, agree on a place to meet.</p></li>
-    <li><svg class="i step-i" aria-hidden="true"><use href="icons.svg#return"/></svg><h3>Bring it back</h3><p>Return the book within 26 days and confirm it in the app.</p></li>
+    <li><svg class="i" aria-hidden="true"><use href="icons.svg#search"/></svg><h3>Find</h3><p>Search by title or ISBN to see copies nearby.</p></li>
+    <li><svg class="i" aria-hidden="true"><use href="icons.svg#pin"/></svg><h3>Meet</h3><p>Send a request and meet up once it’s approved.</p></li>
+    <li><svg class="i" aria-hidden="true"><use href="icons.svg#return"/></svg><h3>Return</h3><p>Hand it back and confirm in the app.</p></li>
   </ol>
 </section>
 
-<section class="band install" id="install" aria-labelledby="install-title">
-  <div class="wrap install-in">
-    <img class="app-icon" src="bokly-icon.png" width="112" height="112" alt="">
-    <h2 id="install-title">Bokly for iPhone</h2>
-    <p>Borrow and lend books nearby.</p>
-    <a class="btn" data-store data-store-only><svg class="i" aria-hidden="true"><use href="icons.svg#download"/></svg>Install App</a>
-    <figure id="qr" hidden><img src="iphone.png" width="112" height="112" alt="QR code for Bokly on the App Store"><figcaption>Scan with your iPhone camera</figcaption></figure>
+<section class="wrap block faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Questions.</h2>
+  <div>
+    <details><summary>Where can I use Bokly?</summary><p>Anywhere in Sweden, on iPhone. What’s available depends on who lists books near you.</p></details>
+    <details><summary>Who can use it?</summary><p>Anyone aged 18 or over with a verified phone number.</p></details>
+    <details><summary>When am I charged?</summary><p>The amount is reserved when you send a request and charged when the lender approves. If it’s declined or not answered within five days, nothing is charged.</p></details>
+    <details><summary>How do lenders get paid?</summary><p>Earnings are added when the book is back. From 100 kr you can cash out to your bank for free.</p></details>
+    <details><summary>What if a book is late or damaged?</summary><p>After 26 days and three days’ grace, the borrower can’t borrow again until it’s returned. For damage, email us and we’ll help.</p></details>
   </div>
-</section>
-
-<section class="wrap section split" id="faq" aria-labelledby="faq-title">
-  <h2 id="faq-title">Good to know</h2>
-  <div class="faq">
-    <details><summary>Where can I use Bokly?</summary><p>Anywhere in Sweden, on iPhone. Books are exchanged in person, so what’s available depends on who lists books near you.</p></details>
-    <details><summary>Who can borrow and lend?</summary><p>Anyone aged 18 or over with a verified phone number.</p></details>
-    <details><summary>When am I charged?</summary><p>59 kr is reserved when you send a request and charged only when the lender approves. If the request is declined, cancelled or not answered within five days, the reservation is released.</p></details>
-    <details><summary>How do lenders get paid?</summary><p>30 kr is added to your balance when you confirm the book is back. From 100 kr you can cash out to your bank account for free, or instantly to a debit card.</p></details>
-    <details><summary>What if a book comes back late?</summary><p>Each loan lasts 26 days, plus three days’ grace. After that the borrower can’t borrow again until the book is returned.</p></details>
-    <details><summary>What if a book is damaged?</summary><p>Lenders describe books honestly and borrowers return them in the same condition. If something goes wrong, email us and we’ll help.</p></details>
-  </div>
-</section>
-
-<section class="wrap contact" id="contact" aria-labelledby="contact-title">
-  <h2 id="contact-title">Still have questions?</h2>
-  <a class="btn btn-ghost" href="mailto:support@bokly.app"><svg class="i" aria-hidden="true"><use href="icons.svg#mail"/></svg>support@bokly.app</a>
 </section>
 </main>
 
-<footer class="foot">
-  <div class="wrap foot-in">
-    <div><a class="brand" href="./" aria-label="Bokly home">bokly</a><p>Read more. Own less.</p></div>
-    <nav aria-label="Footer">
-      <a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="sv.html" hreflang="sv" lang="sv">Svenska</a>
-    </nav>
+<footer class="wrap foot">
+  <p class="ask">Need help? <a href="mailto:support@bokly.app">support@bokly.app</a></p>
+  <div class="foot-row">
+    <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
     <div class="social">
-      <a href="https://www.instagram.com/bokly.app/" rel="noopener" target="_blank" aria-label="Bokly on Instagram"><svg class="i" aria-hidden="true"><use href="icons.svg#instagram"/></svg></a>
-      <a href="https://www.facebook.com/share/19zVZhKRdz/?mibextid=wwXIfr" rel="noopener" target="_blank" aria-label="Bokly on Facebook"><svg class="i" aria-hidden="true"><use href="icons.svg#facebook"/></svg></a>
+      <a href="https://www.instagram.com/bokly.app/" rel="noopener" target="_blank" aria-label="Instagram"><svg class="i" aria-hidden="true"><use href="icons.svg#instagram"/></svg></a>
+      <a href="https://www.facebook.com/share/19zVZhKRdz/?mibextid=wwXIfr" rel="noopener" target="_blank" aria-label="Facebook"><svg class="i" aria-hidden="true"><use href="icons.svg#facebook"/></svg></a>
     </div>
-    <p class="copy">© 2026 Bokly</p>
   </div>
+  <p class="copy">© 2026 Bokly</p>
 </footer>
 </body>
 </html>
