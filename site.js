@@ -12,6 +12,12 @@ if (/^[0-9]+$/.test(appStoreId)) {
   const sv = document.documentElement.lang === 'sv';
   document.querySelector('nav .btn').setAttribute('data-store', '');
   document.querySelectorAll('[data-store]').forEach(link => {
+    link.removeAttribute('aria-disabled');
+    if (link.classList.contains('store-note')) {
+      link.className = 'btn';
+      document.querySelector('.actions').prepend(link);
+      document.querySelector('.actions a[href="#how"]').classList.remove('btn');
+    }
     link.href = 'https://apps.apple.com/se/app/id' + appStoreId;
     link.textContent = sv ? 'Hämta i App Store' : 'Download on the App Store';
   });
