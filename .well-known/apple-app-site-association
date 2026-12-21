@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "3W72M4F29P.com.omnyvault.bokly",
+          "3W72M4F29P.com.omnyvault.bokly.dev"
+        ],
+        "components": [
+          { "/": "/invite", "comment": "Invite links: bokly.app/invite/?code=..." },
+          { "/": "/invite/*" }
+        ]
+      }
+    ]
+  }
+}
