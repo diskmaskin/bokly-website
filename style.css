@@ -64,3 +64,8 @@ h1{font-size:clamp(54px,14vw,90px);margin:19px 0}.intro p{margin-bottom:23px}.ac
 section.wrap{padding:58px 0}.split h2{margin-bottom:0}footer{flex-wrap:wrap;gap:23px}.links{flex-wrap:wrap}small{font-size:10px}summary{font-size:17px}
 }
 @media(max-width:380px){nav div{gap:10px}nav .btn{padding:9px 11px}.actions{gap:12px}.fact strong{font-size:21px}}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:58px 0;flex-wrap:wrap}
+.contact h2{font-size:clamp(36px,4vw,56px);margin:0 0 12px}
+.contact div a{text-decoration:underline;text-underline-offset:4px}
+footer .links{gap:24px}
+@media(max-width:800px){.contact{padding:40px 0}footer .links{gap:16px}}

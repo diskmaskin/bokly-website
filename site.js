@@ -10,7 +10,7 @@ updateEarnings();
 const appStoreId = '';
 if (/^[0-9]+$/.test(appStoreId)) {
   const sv = document.documentElement.lang === 'sv';
-  document.querySelector('.status').textContent = sv ? 'För iPhone i hela Sverige' : 'On iPhone across Sweden';
+  document.querySelector('nav .btn').setAttribute('data-store', '');
   document.querySelectorAll('[data-store]').forEach(link => {
     link.href = 'https://apps.apple.com/se/app/id' + appStoreId;
     link.textContent = sv ? 'Hämta i App Store' : 'Download on the App Store';
