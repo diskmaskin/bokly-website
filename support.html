@@ -1,129 +1,60 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Support - Bokly</title>
-    <meta name="description" content="Get help with Bokly, peer-to-peer book borrowing for iOS.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'primary': '#c2410c',
-                        'primary-hover': '#9a3412',
-                        'secondary': '#ea580c',
-                    }
-                }
-            }
-        }
-    </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support | Bokly</title>
+<meta name="description" content="Get help with Bokly, peer-to-peer book borrowing for iPhone in Sweden.">
+<link rel="canonical" href="https://bokly.app/support.html">
+<meta name="theme-color" content="#fcf9f1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1714" media="(prefers-color-scheme: dark)">
+<script src="theme.js"></script>
+<link rel="icon" href="bokly-icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-white text-gray-900">
-    <div class="min-h-screen">
-        <header class="py-6 px-4 sm:px-6 lg:px-8 border-b border-gray-200">
-            <div class="max-w-4xl mx-auto flex justify-between items-center">
-                <a href="index.html" class="flex items-center gap-3 hover:opacity-80 transition-opacity">
-                    <img src="bokly-icon.png" alt="Bokly" class="w-10 h-10 rounded-lg">
-                    <span class="text-xl font-bold bg-gradient-to-r from-[#c2410c] to-[#ea580c] bg-clip-text text-transparent">Bokly</span>
-                </a>
-                <a href="index.html" class="text-sm text-gray-500 hover:text-[#c2410c] transition-colors">&larr; Back to Home</a>
-            </div>
-        </header>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="./" aria-label="Bokly home">bokly</a>
+  <div class="nav-end"><button class="theme" type="button" aria-label="Switch to dark mode"><svg class="i moon" aria-hidden="true"><use href="icons.svg#moon"/></svg><svg class="i sun" aria-hidden="true"><use href="icons.svg#sun"/></svg></button></div>
+</header>
 
-        <main class="py-16 px-4 sm:px-6 lg:px-8">
-            <div class="max-w-4xl mx-auto">
-                <h1 class="text-4xl sm:text-5xl font-bold mb-8">Support</h1>
+<main class="wrap doc">
+  <h1>Support</h1>
+  <p class="intro">Email us at <a href="mailto:support@bokly.app">support@bokly.app</a> and we’ll get back to you.</p>
 
-                <section class="mb-12">
-                    <h2 class="text-2xl font-semibold mb-4">Contact Us</h2>
-                    <p class="text-gray-600 mb-4">For any questions or issues, reach out to us:</p>
-                    <p class="text-lg"><strong>Email:</strong> <a href="mailto:support@bokly.app" class="text-[#c2410c] hover:underline">support@bokly.app</a></p>
-                </section>
+  <h2 class="sub">Common questions</h2>
+  <details><summary>How do I borrow a book?</summary><ol>
+    <li>Open the Explore tab and browse books near you</li>
+    <li>Tap a book, press Borrow and pay with Stripe. The amount is only reserved for now</li>
+    <li>When the lender approves, you’re charged and can arrange the pickup</li>
+    <li>Confirm pickup in the app to start your 26 days</li>
+  </ol></details>
+  <details><summary>How do I list my books?</summary><ol>
+    <li>Open the Library tab and tap +</li>
+    <li>Scan the ISBN barcode, or search by title</li>
+    <li>Confirm the details and save. Your book is now visible to people nearby</li>
+  </ol></details>
+  <details><summary>What if my request is declined?</summary><p>You aren’t charged. The reserved amount is released, which can take a few days to show depending on your bank. The same happens if you cancel or the lender doesn’t answer within 5 days.</p></details>
+  <details><summary>How long can I keep a book?</summary><p>26 days from pickup, plus a 3 day grace period. After that, your account can’t borrow again until the book is returned.</p></details>
+  <details><summary>How do I get paid as a lender?</summary><p>You earn 30 kr when the book is back and you’ve confirmed the return. From 100 kr you can cash out through Stripe to your bank for free, or instantly to a debit card.</p></details>
+  <details><summary>Why do I need to verify my phone number?</summary><p>So the borrower and lender can reach each other to arrange the handover. It’s required before you borrow or approve a request.</p></details>
+  <details><summary>How do I delete my account?</summary><p>Go to Profile, then Delete Account. This permanently removes your profile, books and history. It isn’t possible while a borrow is in progress.</p></details>
+  <details><summary>The book I borrowed is damaged. What now?</summary><p>Talk to the other person first. If you can’t sort it out, email us and we’ll help.</p></details>
 
-                <section class="mb-12">
-                    <h2 class="text-2xl font-semibold mb-6">Common Questions</h2>
-                    <div class="space-y-6">
-                        <div class="bg-gray-50 rounded-xl p-6">
-                            <h3 class="text-xl font-semibold mb-3">How do I borrow a book?</h3>
-                            <ol class="list-decimal list-inside space-y-2 text-gray-600">
-                                <li>Open Bokly and go to the Explore tab</li>
-                                <li>Browse books available near you (within 5 km)</li>
-                                <li>Tap a book and press Borrow</li>
-                                <li>Review the current loan price and complete payment via Stripe</li>
-                                <li>Wait for the owner to approve your request</li>
-                                <li>Once approved, contact the owner to arrange pickup</li>
-                                <li>Confirm pickup in the app. Your 26-day borrow period begins</li>
-                            </ol>
-                        </div>
+  <h2 class="sub">Report a problem</h2>
+  <p class="intro">Email <a href="mailto:support@bokly.app">support@bokly.app</a> with what happened, how to make it happen again, and your iOS and Bokly versions.</p>
+</main>
 
-                        <div class="bg-gray-50 rounded-xl p-6">
-                            <h3 class="text-xl font-semibold mb-3">How do I list my books?</h3>
-                            <ol class="list-decimal list-inside space-y-2 text-gray-600">
-                                <li>Go to your Library tab</li>
-                                <li>Tap the + button</li>
-                                <li>Scan the ISBN barcode on the back of the book, or search by title</li>
-                                <li>Confirm the book details and save</li>
-                                <li>Your book is now visible to borrowers nearby</li>
-                            </ol>
-                        </div>
-
-                        <div class="bg-gray-50 rounded-xl p-6">
-                            <h3 class="text-xl font-semibold mb-3">What happens when my request is declined?</h3>
-                            <p class="text-gray-600">You will be fully refunded the amount paid. Refunds are processed by Stripe and typically appear within 5–10 business days depending on your bank.</p>
-                        </div>
-
-                        <div class="bg-gray-50 rounded-xl p-6">
-                            <h3 class="text-xl font-semibold mb-3">How long can I borrow a book?</h3>
-                            <p class="text-gray-600">The borrow period is <strong>26 days</strong> from the day you confirm pickup. There is a 3-day grace period after that. If the book is not returned, your account may be restricted from making new borrow requests.</p>
-                        </div>
-
-                        <div class="bg-gray-50 rounded-xl p-6">
-                            <h3 class="text-xl font-semibold mb-3">How do I get paid as a lender?</h3>
-                            <p class="text-gray-600">Your earnings are shown before you accept a request. Payouts are handled through Stripe Connect and sent to your registered bank account after pickup is confirmed.</p>
-                        </div>
-
-                        <div class="bg-gray-50 rounded-xl p-6">
-                            <h3 class="text-xl font-semibold mb-3">Why do I need to verify my phone number?</h3>
-                            <p class="text-gray-600">Phone verification is required before you can borrow or approve borrow requests. When a borrow is approved, the borrower and lender exchange phone numbers to arrange the physical handover. This ensures both parties can reach each other.</p>
-                        </div>
-
-                        <div class="bg-gray-50 rounded-xl p-6">
-                            <h3 class="text-xl font-semibold mb-3">How do I delete my account?</h3>
-                            <p class="text-gray-600">Go to <strong>Profile → Delete Account</strong>. This permanently removes your profile, books, borrow history, and all associated data. This action cannot be undone.</p>
-                        </div>
-
-                        <div class="bg-gray-50 rounded-xl p-6">
-                            <h3 class="text-xl font-semibold mb-3">The book I borrowed is damaged. What do I do?</h3>
-                            <p class="text-gray-600">Disputes over book condition are between the lender and borrower directly. We recommend discussing the issue with the other party first. If you need further help, contact us at <a href="mailto:support@bokly.app" class="text-[#c2410c] hover:underline">support@bokly.app</a>.</p>
-                        </div>
-                    </div>
-                </section>
-
-                <section class="mb-12">
-                    <h2 class="text-2xl font-semibold mb-4">Report a Problem</h2>
-                    <p class="text-gray-600 mb-4">Found a bug or something not working? Email us with:</p>
-                    <ul class="list-disc list-inside space-y-2 text-gray-600 mb-6">
-                        <li>Description of the issue</li>
-                        <li>Steps to reproduce</li>
-                        <li>iOS version and Bokly version (found in Settings → General → About)</li>
-                    </ul>
-                    <p class="text-lg"><strong>Email:</strong> <a href="mailto:support@bokly.app" class="text-[#c2410c] hover:underline">support@bokly.app</a></p>
-                </section>
-            </div>
-        </main>
-
-        <footer class="py-8 px-4 sm:px-6 lg:px-8 border-t border-gray-200">
-            <div class="max-w-4xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
-                <p class="text-sm text-gray-500">&copy; 2026 Bokly. All rights reserved.</p>
-                <div class="flex gap-6">
-                    <a href="support.html" class="text-sm text-gray-500 hover:text-[#c2410c] transition-colors">Support</a>
-                    <a href="privacy.html" class="text-sm text-gray-500 hover:text-[#c2410c] transition-colors">Privacy Policy</a>
-                    <a href="terms.html" class="text-sm text-gray-500 hover:text-[#c2410c] transition-colors">Terms of Service</a>
-                </div>
-            </div>
-        </footer>
+<footer class="wrap foot">
+  <p class="ask">Need help? <a href="mailto:support@bokly.app">support@bokly.app</a></p>
+  <div class="foot-row">
+    <nav aria-label="Footer"><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    <div class="social">
+      <a href="https://www.instagram.com/bokly.app/" rel="noopener" target="_blank" aria-label="Instagram"><svg class="i" aria-hidden="true"><use href="icons.svg#instagram"/></svg></a>
+      <a href="https://www.facebook.com/share/19zVZhKRdz/?mibextid=wwXIfr" rel="noopener" target="_blank" aria-label="Facebook"><svg class="i" aria-hidden="true"><use href="icons.svg#facebook"/></svg></a>
     </div>
+  </div>
+  <p class="copy">© 2026 Bokly</p>
+</footer>
 </body>
 </html>
