@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bokly · Låna böcker av grannar i hela Sverige</title>
+<title>Låna böcker av grannar i hela Sverige | Bokly</title>
 <meta name="description" content="Låna en fysisk bok av någon i närheten för 59 kr i 26 dagar, eller låna ut dina och tjäna 30 kr per avslutat lån. Bokly för iPhone, i hela Sverige.">
 <link rel="canonical" href="https://bokly.app/sv.html">
 <link rel="alternate" hreflang="en" href="https://bokly.app/">
@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://bokly.app/sv.html">
 <meta property="og:locale" content="sv_SE">
 <meta property="og:locale:alternate" content="en_GB">
-<meta property="og:title" content="Bokly · Låna böcker av dina grannar">
+<meta property="og:title" content="Bokly: låna böcker av dina grannar">
 <meta property="og:description" content="59 kr för 26 dagar med en bok från någon i närheten. Låna ut dina och tjäna 30 kr varje gång en kommer tillbaka.">
 <meta property="og:image" content="https://bokly.app/handoff.jpg">
 <meta property="og:image:alt" content="Två personer lämnar över en trave böcker på en solig gata">
@@ -30,27 +30,29 @@
 <a class="skip" href="#main">Hoppa till innehållet</a>
 <header class="wrap nav">
   <a class="brand" href="sv.html" aria-label="Bokly startsida">bokly</a>
-  <nav aria-label="Huvudmeny"><a href="#how">Så funkar det</a><a href="#pricing">Priser</a><a href="#lend">Tjäna</a><a href="#faq">Frågor</a></nav>
+  <nav aria-label="Huvudmeny"><a href="#pricing">Priser</a><a href="#how">Så funkar det</a><a href="#faq">Frågor</a></nav>
   <div class="nav-end">
     <a class="lang" href="./" hreflang="en" lang="en">English</a>
-    <a class="btn btn-sm" data-store hidden>Ladda ner</a>
+    <a class="btn btn-sm" href="#install" data-store><svg class="i" aria-hidden="true"><use href="icons.svg#download"/></svg>Installera</a>
   </div>
 </header>
 
 <main id="main">
 <section class="wrap hero" aria-labelledby="hero-title">
   <div class="intro">
-    <p class="eyebrow">Boklån mellan grannar</p>
+    <p class="kicker">Boklån mellan grannar</p>
     <h1 id="hero-title">Låna böcker<br><em>av dina grannar.</em></h1>
     <p class="lead">59&nbsp;kr för 26&nbsp;dagar med en bok från någon i närheten. Låna ut dina och tjäna 30&nbsp;kr varje gång en kommer tillbaka.</p>
     <div class="actions">
-      <a class="btn" href="#how" data-primary>Så funkar det</a>
-      <a class="link" href="#lend">Vad kan din bokhylla ge? <span aria-hidden="true">→</span></a>
+      <a class="btn" href="#install" data-store><svg class="i" aria-hidden="true"><use href="icons.svg#download"/></svg>Installera appen</a>
+      <a class="link" href="#how">Så funkar det</a>
     </div>
-    <p class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg><span>För iPhone, i hela Sverige</span><span aria-hidden="true">·</span><span>Betalning via Stripe</span></p>
-    <img hidden id="qr" src="iphone.png" width="112" height="112" alt="QR-kod: skanna för att ladda ner Bokly till iPhone">
+    <ul class="meta">
+      <li><svg class="i" aria-hidden="true"><use href="icons.svg#phone"/></svg>För iPhone i hela Sverige</li>
+      <li><svg class="i" aria-hidden="true"><use href="icons.svg#lock"/></svg>Säker betalning med Stripe</li>
+    </ul>
   </div>
-  <img class="photo" src="handoff.jpg" srcset="handoff-960.jpg 960w, handoff.jpg 1536w" sizes="(max-width: 800px) 92vw, 52vw" width="1536" height="1024" fetchpriority="high" alt="Två personer lämnar över en trave böcker på en solig gata">
+  <img class="photo" src="handoff.jpg" srcset="handoff-960.jpg 960w, handoff.jpg 1536w" sizes="(max-width: 899px) 92vw, 52vw" width="1536" height="1024" fetchpriority="high" alt="Två personer lämnar över en trave böcker på en solig gata">
 </section>
 
 <section class="band" id="pricing" aria-labelledby="pricing-title">
@@ -58,90 +60,76 @@
     <h2 class="sr-only" id="pricing-title">Priser</h2>
     <div class="prices">
       <article class="price">
-        <p class="eyebrow">Låna</p>
-        <p class="amount">59 kr</p>
-        <p class="per">per bok · 26 dagar att läsa</p>
-        <p>Reserveras när du skickar en förfrågan. Dras först när ägaren godkänner, annars släpps reservationen.</p>
+        <h3><svg class="i" aria-hidden="true"><use href="icons.svg#book"/></svg>Låna</h3>
+        <p class="amount">59&nbsp;kr</p>
+        <p class="per">per bok</p>
+        <ul class="facts">
+          <li><svg class="i" aria-hidden="true"><use href="icons.svg#calendar"/></svg>26 dagar att läsa</li>
+          <li><svg class="i" aria-hidden="true"><use href="icons.svg#card"/></svg>Dras först när ägaren godkänner</li>
+        </ul>
       </article>
       <article class="price">
-        <p class="eyebrow">Låna ut</p>
-        <p class="amount">30 kr</p>
+        <h3><svg class="i" aria-hidden="true"><use href="icons.svg#coins"/></svg>Låna ut</h3>
+        <p class="amount">30&nbsp;kr</p>
         <p class="per">per avslutat lån</p>
-        <p>Ta ut pengarna från 100 kr till ditt bankkonto eller kort. Vanliga utbetalningar är gratis.</p>
+        <ul class="facts">
+          <li><svg class="i" aria-hidden="true"><use href="icons.svg#check"/></svg>Du godkänner varje förfrågan</li>
+          <li><svg class="i" aria-hidden="true"><use href="icons.svg#refresh"/></svg>Gratis utbetalning från 100&nbsp;kr</li>
+        </ul>
       </article>
     </div>
-    <p class="fine">Betalningar och utbetalningar hanteras säkert av Stripe. Ingen prenumeration.</p>
   </div>
 </section>
 
 <section class="wrap section" id="how" aria-labelledby="how-title">
-  <p class="eyebrow">Så funkar det</p>
-  <h2 id="how-title">Tre steg till nästa bok</h2>
+  <h2 id="how-title">Så funkar det</h2>
   <ol class="steps">
-    <li><span class="num" aria-hidden="true">01</span><h3>Hitta en bok</h3><p>Sök på titel eller ISBN och se vem som har ett exemplar nära dig.</p></li>
-    <li><span class="num" aria-hidden="true">02</span><h3>Ses i närheten</h3><p>Skicka en förfrågan. När ägaren godkänner bestämmer ni var ni ses. Dina 26 dagar börjar vid hämtningen.</p></li>
-    <li><span class="num" aria-hidden="true">03</span><h3>Lämna tillbaka</h3><p>Ge tillbaka boken personligen och bekräfta returen i appen.</p></li>
+    <li><svg class="i step-i" aria-hidden="true"><use href="icons.svg#search"/></svg><h3>Hitta en bok</h3><p>Sök på titel eller ISBN och se vem som har ett exemplar nära dig.</p></li>
+    <li><svg class="i step-i" aria-hidden="true"><use href="icons.svg#pin"/></svg><h3>Ses i närheten</h3><p>Skicka en förfrågan. När den godkänts bestämmer ni var ni ses.</p></li>
+    <li><svg class="i step-i" aria-hidden="true"><use href="icons.svg#return"/></svg><h3>Lämna tillbaka</h3><p>Lämna tillbaka boken inom 26 dagar och bekräfta i appen.</p></li>
   </ol>
 </section>
 
-<section class="dark" id="lend" aria-labelledby="lend-title">
-  <div class="wrap section split">
-    <div>
-      <p class="eyebrow">Låna ut</p>
-      <h2 id="lend-title">Vad kan din bokhylla ge?</h2>
-      <ul class="ticks">
-        <li>Skanna ISBN och lägg upp en bok på några sekunder</li>
-        <li>Du väljer vilka förfrågningar du godkänner</li>
-        <li>30 kr för varje avslutat lån</li>
-      </ul>
-    </div>
-    <form class="calc" aria-label="Räkna ut din intäkt" onsubmit="return false">
-      <div class="field">
-        <label for="books">Böcker du lägger upp <b id="books-v">10</b></label>
-        <input id="books" type="range" min="1" max="50" value="10">
-      </div>
-      <div class="field">
-        <label for="rate">Lån per bok och år <b id="rate-v">3</b></label>
-        <input id="rate" type="range" min="1" max="12" value="3">
-      </div>
-      <div class="result" aria-live="polite">
-        <output id="year" for="books rate">900 kr</output>
-        <p>per år · ungefär <b id="month">75 kr</b> i månaden</p>
-      </div>
-      <p class="fine">Räkneexempel. Intäkten beror på efterfrågan där du bor.</p>
-    </form>
+<section class="band install" id="install" aria-labelledby="install-title">
+  <div class="wrap install-in">
+    <img class="app-icon" src="bokly-icon.png" width="112" height="112" alt="">
+    <h2 id="install-title">Bokly för iPhone</h2>
+    <p>Låna och låna ut böcker nära dig.</p>
+    <a class="btn" data-store data-store-only><svg class="i" aria-hidden="true"><use href="icons.svg#download"/></svg>Installera appen</a>
+    <figure id="qr" hidden><img src="iphone.png" width="112" height="112" alt="QR-kod till Bokly i App Store"><figcaption>Skanna med iPhone-kameran</figcaption></figure>
   </div>
 </section>
 
 <section class="wrap section split" id="faq" aria-labelledby="faq-title">
-  <div><p class="eyebrow">Frågor</p><h2 id="faq-title">Bra att veta</h2></div>
+  <h2 id="faq-title">Bra att veta</h2>
   <div class="faq">
     <details><summary>Var kan jag använda Bokly?</summary><p>I hela Sverige, på iPhone. Böckerna lämnas över personligen, så utbudet beror på vem som lägger upp böcker nära dig.</p></details>
     <details><summary>Vem kan låna och låna ut?</summary><p>Alla som har fyllt 18 år och verifierat sitt telefonnummer.</p></details>
-    <details><summary>När betalar jag?</summary><p>59 kr reserveras via Stripe när du skickar en förfrågan och dras först när ägaren godkänner. Om förfrågan nekas, avbryts eller inte besvaras inom fem dagar släpps reservationen.</p></details>
+    <details><summary>När betalar jag?</summary><p>59 kr reserveras när du skickar en förfrågan och dras först när ägaren godkänner. Om förfrågan nekas, avbryts eller inte besvaras inom fem dagar släpps reservationen.</p></details>
     <details><summary>Hur får jag betalt när jag lånar ut?</summary><p>30 kr läggs till ditt saldo när du bekräftar att boken är tillbaka. Från 100 kr kan du ta ut pengarna gratis till ditt bankkonto, eller direkt till ett betalkort.</p></details>
     <details><summary>Vad händer om en bok lämnas tillbaka sent?</summary><p>Varje lån varar i 26 dagar, plus tre dagars marginal. Därefter kan låntagaren inte låna fler böcker förrän boken är tillbaka.</p></details>
     <details><summary>Vad händer om en bok skadas?</summary><p>Den som lånar ut beskriver boken ärligt och låntagaren lämnar tillbaka den i samma skick. Om något går fel, mejla oss så hjälper vi till.</p></details>
   </div>
 </section>
 
-<section class="band" id="contact" aria-labelledby="contact-title">
-  <div class="wrap contact">
-    <div><h2 id="contact-title">Har du fler frågor?</h2><p>Mejla oss på svenska eller engelska.</p></div>
-    <a class="btn" href="mailto:support@bokly.app">support@bokly.app</a>
-  </div>
+<section class="wrap contact" id="contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">Har du fler frågor?</h2>
+  <a class="btn btn-ghost" href="mailto:support@bokly.app"><svg class="i" aria-hidden="true"><use href="icons.svg#mail"/></svg>support@bokly.app</a>
 </section>
 </main>
 
-<footer class="wrap foot">
-  <div><a class="brand" href="sv.html" aria-label="Bokly startsida">bokly</a><p>Läs mer. Äg mindre.</p></div>
-  <nav aria-label="Sidfot">
-    <a href="support.html">Support</a><a href="privacy.html">Integritet</a><a href="terms.html">Villkor</a>
-    <a href="https://www.instagram.com/bokly.app/" rel="noopener" target="_blank">Instagram</a>
-    <a href="https://www.facebook.com/share/19zVZhKRdz/?mibextid=wwXIfr" rel="noopener" target="_blank">Facebook</a>
-    <a href="./" hreflang="en" lang="en">English</a>
-  </nav>
-  <p class="copy">© 2026 Bokly · Sverige</p>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div><a class="brand" href="sv.html" aria-label="Bokly startsida">bokly</a><p>Läs mer. Äg mindre.</p></div>
+    <nav aria-label="Sidfot">
+      <a href="support.html">Support</a><a href="privacy.html">Integritet</a><a href="terms.html">Villkor</a><a href="./" hreflang="en" lang="en">English</a>
+    </nav>
+    <div class="social">
+      <a href="https://www.instagram.com/bokly.app/" rel="noopener" target="_blank" aria-label="Bokly på Instagram"><svg class="i" aria-hidden="true"><use href="icons.svg#instagram"/></svg></a>
+      <a href="https://www.facebook.com/share/19zVZhKRdz/?mibextid=wwXIfr" rel="noopener" target="_blank" aria-label="Bokly på Facebook"><svg class="i" aria-hidden="true"><use href="icons.svg#facebook"/></svg></a>
+    </div>
+    <p class="copy">© 2026 Bokly</p>
+  </div>
 </footer>
 </body>
 </html>
