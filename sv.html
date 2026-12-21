@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bokly | Låna och låna ut böcker nära dig</title>
+<meta name="description" content="Låna en bok av en granne för 59 kr eller tjäna 30 kr för varje avslutat lån från din egen bokhylla.">
+<meta property="og:image" content="https://bokly.app/handoff.jpg">
+<link rel="alternate" hreflang="sv" href="https://bokly.app/sv.html">
+<link rel="alternate" hreflang="en" href="https://bokly.app/">
+<link rel="icon" href="bokly-icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body id="top">
+<nav class="wrap"><a class="brand" href="#top">bokly</a>
+<div class="links"><a href="#how">Så funkar det</a><a href="#lend">Låna ut</a><a href="#faq">Frågor</a></div>
+<div><a href="index.html" lang="en">EN</a>
+<a class="btn" href="https://www.instagram.com/bokly.app/" data-store>Följ lanseringen ↗</a></div></nav>
+<main>
+<header class="wrap hero">
+<div class="intro" id="hamta">
+<small class="status">Kommer till iPhone i Sverige</small>
+<h1>Läs mer.<br><em>Äg mindre.</em></h1>
+<p>Låna en bok av en granne för 59 kr eller tjäna 30 kr för varje avslutat lån från din egen bokhylla.</p>
+<div class="actions"><a class="btn" href="https://www.instagram.com/bokly.app/" data-store><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7"/></svg>Följ på Instagram</a><a href="#how">Så funkar det ↓</a></div>
+<img hidden id="qr" src="iphone.png" alt="Skanna för att öppna sidan på iPhone">
+</div>
+<img class="photo" width="1536" height="1024" fetchpriority="high" src="handoff.jpg" alt="Två grannar lämnar över en trave böcker">
+</header>
+<div class="band"><div class="wrap facts"><div class="fact"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 4v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></svg><div><strong>59 kr</strong><span>Per bok du lånar</span></div></div><div class="fact"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg><div><strong>26 dagar</strong><span>För att läsa och lämna tillbaka</span></div></div><div class="fact"><svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="9" cy="6" rx="7" ry="3"/><path d="M2 6v9q0 3 6 3M2 10q0 3 7 3m7-7v3"/><circle cx="16" cy="16" r="6"/></svg><div><strong>30 kr</strong><span>Per avslutat utlån</span></div></div></div></div>
+<section class="wrap" id="how"><small>Så funkar det</small><h2>Så lånar du en bok</h2><div class="steps"><article><small>01</small><h3>Hitta en bok</h3><p>Sök på titel eller ISBN och se vilka böcker som finns nära dig. Utbudet varierar mellan olika områden.</p></article><article><small>02</small><h3>Ses i närheten</h3><p>Skicka en förfrågan. När ägaren godkänner den bestämmer ni var ni ska ses. Dina 26 dagar börjar när du bekräftar hämtningen i Bokly.</p></article><article><small>03</small><h3>Lämna tillbaka</h3><p>Bestäm när ni ska ses igen. Bekräfta returen i appen så att ägaren får sin ersättning.</p></article></div></section>
+<div class="dark"><section class="wrap split" id="lend">
+<div><small>Låna ut</small><h2>Vad kan din bokhylla ge?</h2>
+<p>Skanna bokens ISBN för att lägga till den. Du väljer vilka lån du godkänner. Varje avslutat lån ger dig 30 kr på ditt saldo.</p></div>
+<div class="calc"><label for="count">Avslutade lån · <b id="num">5</b></label>
+<input id="count" type="range" min="1" max="30" value="5">
+<output for="count">150 kr</output>
+<p>Räkneexempel. Du kan ta ut pengar från 100 kr.</p></div></section></div>
+<section class="wrap split" id="faq"><div><small>Frågor</small><h2>Bra att veta</h2></div><div><details><summary>Var kan jag använda Bokly?</summary><p>Bokly är till för dig med iPhone i Sverige. Ni träffas lokalt och utbudet varierar mellan olika områden.</p></details><details><summary>Vem kan låna och låna ut?</summary><p>Du måste ha fyllt 18 år och verifiera ditt telefonnummer för att låna eller låna ut.</p></details><details><summary>När betalar jag?</summary><p>Stripe reserverar 59 kr när du skickar en förfrågan. Pengarna dras när ägaren godkänner lånet. Om förfrågan nekas eller löper ut släpps reservationen.</p></details><details><summary>Vad händer vid en sen retur?</summary><p>Kontakta ägaren och bestäm en tid för retur. Efter lånetiden på 26 dagar och ytterligare tre dagar begränsas ditt konto tills returen är löst.</p></details></div></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top">bokly</a><div class="links"><a href="https://www.instagram.com/bokly.app/">Instagram ↗</a><a href="support.html">Support</a><a href="privacy.html">Integritet</a><a href="terms.html">Villkor</a></div></footer>
+</body></html>
