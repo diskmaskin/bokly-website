@@ -69,3 +69,4 @@ section.wrap{padding:58px 0}.split h2{margin-bottom:0}footer{flex-wrap:wrap;gap:
 .contact div a{text-decoration:underline;text-underline-offset:4px}
 footer .links{gap:24px}
 @media(max-width:800px){.contact{padding:40px 0}footer .links{gap:16px}}
+@media(max-width:600px){footer .links{width:100%;display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:14px 20px}footer .links a:nth-child(3){grid-column:1}}
